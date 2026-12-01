@@ -119,7 +119,8 @@ cantidadSolicitada, cantidadRecibida }] }] }] }`.
 - **RC por masivo (Kevin, 2026-11-08; 2026-11-19 salen Granjas y Portales Norte; 2026-12-01 vuelven Granjas y Portales
   Norte y se suman Santa Fe y San Ángel):** en **Campestre, Zedec, Portales Norte, Granjas, Santa Fe y San Ángel** (`TIENDAS_RC_MASIVO`,
   comparado con el campo `tienda` del backend sin mayúsculas ni acentos) las órdenes **RC** —External ID que no inicia con 7, sin contar ceros
-  a la izquierda— no muestran el ID Nitro ni el botón Copiar: la tarjeta avisa que lo de RC se carga por masivo
+  a la izquierda— no muestran el ID Nitro ni el botón Copiar: la tarjeta avisa que deben hacer el check-in de los pallets en la app de
+  Aduana (desde 2026-12-01; antes decía que lo de RC se carga por masivo)
   (ver `Dash-RC-Masivo`) y que no se ingrese en esa orden. RL (inician con 7), transferencias y demás tiendas, sin
   cambio. Candado de UX: el ID sigue en el JSON del backend. Para sumar una tienda, agregarla a `TIENDAS_RC_MASIVO`.
 
